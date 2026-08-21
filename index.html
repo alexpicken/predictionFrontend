@@ -6,7 +6,7 @@
   <title>Big Bombo Predictions</title>
 
   <!-- Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fjalla+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fjalla+One&display=swap" rel="stylesheet">
 
   <!-- Styles -->
   <link rel="stylesheet" href="./style.css">
@@ -39,16 +39,16 @@
       </div>
 
       <nav class="meta">
-        <!-- last-updated removed per request -->
+        <!-- navigation placeholder -->
       </nav>
     </div>
   </header>
 
   <main class="container main-grid" id="app">
     <!-- Left column: Ranking -->
-    <section class="card" aria-labelledby="rankingHeading">
+    <section class="card ranking-card" aria-labelledby="rankingHeading">
       <div class="card-head">
-        <h2 id="rankingHeading">Ranking Table</h2>
+        <h2 id="rankingHeading" class="card-title">🎯 Ranking Table</h2>
       </div>
       <div class="card-body">
         <div class="table-wrap">
@@ -70,9 +70,9 @@
     </section>
 
     <!-- Right column: Real table -->
-    <section class="card" aria-labelledby="realHeading">
+    <section class="card real-table-card" aria-labelledby="realHeading">
       <div class="card-head">
-        <h2 id="realHeading">Real Table</h2>
+        <h2 id="realHeading" class="card-title">🏆 Real Table</h2>
       </div>
       <div class="card-body">
         <div class="table-wrap">
@@ -97,8 +97,6 @@
       <!-- JS will fill dynamic cards here -->
     </section>
   </main>
-
-  <!-- Footer removed per request -->
 
   <!-- Keep your script; it will still find the same ids/selectors -->
   <script src="./script.js"></script>
