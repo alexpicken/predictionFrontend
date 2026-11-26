@@ -5,7 +5,7 @@
 // - Renders Best/Worst person-team predictions (lowest/highest diffs) below ranking
 
 (function () {
-  const REAL_ENDPOINT = 'https://beatthedragon.onrender.com/';
+  const REAL_ENDPOINT = '/api/';
   const RANKING_LOCAL = './data.json';
   const BEST_WORST_COUNT = 5;
 
